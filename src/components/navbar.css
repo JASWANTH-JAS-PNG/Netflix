@@ -1,0 +1,162 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.85) 0%, transparent 100%);
+    transition: background-color 0.4s ease;
+}
+
+.navbar-scrolled {
+    background-color: #141414;
+}
+
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.netflix-logo {
+    color: #E50914;
+    font-size: 1.75em;
+    font-weight: 900;
+    letter-spacing: 4px;
+    cursor: pointer;
+    font-style: italic;
+    user-select: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 0.84em;
+    transition: color 0.2s;
+}
+
+.nav-links li a:hover {
+    color: #b3b3b3;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    color: #e5e5e5;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+.search-box.open {
+    border: 1px solid #fff;
+    padding: 4px 8px;
+    background: rgba(0,0,0,0.75);
+}
+
+.search-input-nav {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 0.9em;
+    width: 200px;
+    padding: 2px 6px;
+}
+
+.nav-label {
+    color: #e5e5e5;
+    font-size: 0.84em;
+    cursor: pointer;
+}
+
+.avatar {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.avatar img {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.avatar-caret {
+    color: #e5e5e5;
+    font-size: 0.7em;
+}
+
+
+
+.Navbar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+
+.Navbar .nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+
+.Navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.Navbar .nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+.Navbar .search-bar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+.Navbar .search-bar input {
+    padding: 5px;
+    border: none;
+    border-radius: 4px;
+}
+
+
+.Navbar .search-bar button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+}

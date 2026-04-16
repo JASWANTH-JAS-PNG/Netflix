@@ -1,0 +1,121 @@
+.mylist-page {
+    background-color: #141414;
+    min-height: 100vh;
+}
+
+.mylist-content {
+    padding: 100px 60px 60px;
+}
+
+.mylist-heading {
+    color: #e5e5e5;
+    font-size: 1.8em;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.mylist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 6px;
+}
+
+.mylist-card {
+    position: relative;
+    height: 124px;
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mylist-card:hover {
+    transform: scale(1.06);
+    z-index: 10;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.9);
+}
+
+.mylist-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    background-color: #2f2f2f;
+}
+
+.mylist-card-overlay {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 10px 8px 8px;
+    background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, transparent 100%);
+    transform: translateY(100%);
+    transition: transform 0.25s ease;
+}
+
+.mylist-card:hover .mylist-card-overlay {
+    transform: translateY(0);
+}
+
+.mylist-card-title {
+    color: #fff;
+    font-size: 0.78em;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mylist-card-meta {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.mylist-year {
+    color: #46d369;
+    font-size: 0.7em;
+    font-weight: 700;
+}
+
+.mylist-remove-btn {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #fff;
+    font-size: 0.68em;
+    padding: 3px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-family: inherit;
+}
+
+.mylist-remove-btn:hover {
+    background: rgba(229,9,20,0.7);
+    border-color: #E50914;
+}
+
+.mylist-empty {
+    text-align: center;
+    padding: 80px 0;
+    color: #757575;
+}
+
+.mylist-empty p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.mylist-empty-sub {
+    font-size: 0.95em;
+}
+
+.mylist-empty-sub a {
+    color: #e5e5e5;
+    text-decoration: none;
+}
+
+.mylist-empty-sub a:hover {
+    text-decoration: underline;
+}

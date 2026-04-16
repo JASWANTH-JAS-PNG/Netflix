@@ -1,0 +1,60 @@
+.Hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f5f5f5;
+    text-align: center;
+    padding: 20px;
+    background-image: url('://in.ihttpsmages.search.yahoo.com/images/view;_ylt=AwrKAypUYMtpR709p1q9HAx.;_ylu=c2VjA3NyBHNsawNpbWcEb2lkA2U5YmZiZWUyYWVkYmY4Nzg1OTk0MTAxZjYyNmNiZTIwBGdwb3MDNwRpdANiaW5n?back=https%3A%2F%2Fin.images.search.yahoo.com%2Fsearch%2Fimages%3Fp%3Dstranger%2Bthings%2Bcover.netflix%26ei%3DUTF-8%26type%3DE210IN826G0%26fr%3Dmcafee%26fr2%3Dp%253As%252Cv%253Ai%252Cm%253Asb-top%26tab%3Dorganic%26ri%3D7&w=2400&h=2400&imgurl=i.pinimg.com%2Foriginals%2F7f%2F51%2F97%2F7f51974549348ba4d5ae50956086708d.jpg&rurl=https%3A%2F%2Fco.pinterest.com%2Fpin%2F26036504091039196%2F&size=423KB&p=stranger+things+cover.netflix&oid=e9bfbee2aedbf8785994101f626cbe20&fr2=p%3As%2Cv%3Ai%2Cm%3Asb-top&fr=mcafee&tt=Everything+We+Know+About+Stranger+Things+Season+4+%7C+Stranger+things+...&b=0&ni=350&no=7&ts=&tab=organic&sigr=2cID.svETtiL&sigb=0j41V5cTUWA9&sigi=DAfqiJM5JaJ9&sigt=e10UjIp4noo7&.crumb=FhqUfPCjOi0&fr=mcafee&fr2=p%3As%2Cv%3Ai%2Cm%3Asb-top&type=E210IN826G0');  
+
+    background-size: cover;
+    background-position: center;
+}
+
+.Hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: #333;
+}
+.Hero p {
+    font-size: 1.2em;
+    color: #555;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.Hero a {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 1em;
+}
+.Hero a:hover {
+    background-color: #0056b3;
+}
+
+.Hero .movie-poster {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+
+.Hero .movie-poster:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.Hero .movie-poster:active {
+    transform: scale(0.95);
+    transition: transform 0.1s ease;
+}
+.Hero .movie-poster:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}

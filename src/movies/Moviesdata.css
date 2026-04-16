@@ -1,0 +1,52 @@
+.Movies{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.Movie {
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+
+
+.Movie img {
+    width: 100%;
+    height: auto;
+}
+
+
+.Movie h2 {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+
+
+.Movie p {
+    font-size: 0.9em;
+    color: #555;
+    margin: 0 10px 10px;
+}
+
+
+.Movie a {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 5px 10px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.Movie a:hover {
+    background-color: #0056b3;
+}   

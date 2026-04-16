@@ -1,0 +1,102 @@
+.footer {
+    background-color: #141414;
+    padding: 60px 60px 40px;
+    margin-top: 40px;
+    border-top: 1px solid #222;
+}
+
+.footer-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.footer-phone {
+    color: #757575;
+    font-size: 0.95em;
+    margin-bottom: 28px;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.footer-links a {
+    color: #757575;
+    text-decoration: none;
+    font-size: 0.78em;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #e5e5e5;
+    text-decoration: underline;
+}
+
+.footer-copy {
+    color: #757575;
+    font-size: 0.78em;
+}
+
+
+
+.Footer p {
+    margin: 0;
+    font-size: 1em;
+}       
+
+
+.Footer a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+
+
+.Footer a:hover {
+    text-decoration: underline;
+}
+
+
+
+.Footer .social-icons {
+    margin-top: 10px;
+}
+
+
+.Footer .social-icons a {
+    margin: 0 5px;
+    color: #fff;
+    font-size: 1.5em;
+    text-decoration: none;
+}   
+
+.Footer .social-icons a:hover {
+    color: #007BFF;
+}
+
+
+.Footer .contact-info {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+
+.contact-info a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+
+.Footer .newsletter {
+    margin-top: 20px;
+}
